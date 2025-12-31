@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy New Year 2026 My Wife</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  background:linear-gradient(135deg,#2b0033,#000);
+  font-family:Segoe UI,sans-serif;
+  color:white;
+  text-align:center;
+}
+.container{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+.card{
+  max-width:420px;
+  background:rgba(0,0,0,0.75);
+  padding:25px;
+  border-radius:22px;
+  box-shadow:0 0 35px #ff4da6;
+}
+img{
+  width:160px;
+  height:160px;
+  border-radius:50%;
+  border:4px solid #ff4da6;
+  object-fit:cover;
+}
+h1{
+  color:#ffb6c1;
+  margin-top:15px;
+}
+.wish{
+  display:none;
+  margin-top:12px;
+  font-size:16px;
+  line-height:1.6;
+}
+.from{
+  margin-top:20px;
+  font-size:18px;
+  color:#ffd700;
+}
+.tap{
+  font-size:13px;
+  color:#ccc;
+  margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<div class="card" onclick="startWishes()">
+
+<img src="wife.jpg" alt="My Wife">
+
+<h1>💖 Happy New Year 2026 My Wife 💖</h1>
+
+<div class="wish">
+Happy New Year to my amazing wife!  
+May your year be filled with joy, love, and success, bringing you closer to your dreams while our bond deepens with every moment.
+</div>
+
+<div class="wish">Happy New Year to the queen of my heart 👑</div>
+<div class="wish">You’re my best adventure ❤️</div>
+<div class="wish">Cheers to our beautiful love story 🥂</div>
+<div class="wish">Thank you for making every year the best one yet 💕</div>
+<div class="wish">I’m so grateful to start another year with you 💖</div>
+
+<div class="from wish">
+With all my love,<br>
+<b>Nitesh Nirmal</b>
+</div>
+
+<div class="tap">(Tap anywhere 💕)</div>
+
+</div>
+</div>
+
+<script>
+let started=false;
+function startWishes(){
+  if(started) return;
+  started=true;
+  let w=document.querySelectorAll(".wish");
+  w.forEach((el,i)=>{
+    setTimeout(()=>{el.style.display="block";}, i*1500);
+  });
+}
+</script>
+
+</body>
+</html>
